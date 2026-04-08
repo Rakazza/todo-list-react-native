@@ -41,3 +41,8 @@ app-example
 # generated native folders
 /ios
 /android
+
+# API Keys & Secrets
+.env
+.env.local
+.env.*
